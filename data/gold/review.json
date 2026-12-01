@@ -1,0 +1,753 @@
+{
+ "F00": {
+  "decision": "reject",
+  "reason": "answer mismatch: quote says the flight prototype was completed in 2025, the question asks when it was launched"
+ },
+ "F01": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "quotes": [
+   "Со 2 по 10 марта 1978 года Владимир Ремек в качестве космонавта-исследователя совершил космический полёт на космическом корабле «Союз-28»; infobox: время = 7 суток 22 часа 16 минут и 30 секунд"
+  ],
+  "answer": "В 1978 году (со 2 по 10 марта, «Союз-28»); провёл в космосе 7 суток 22 часа 16 минут 30 секунд.",
+  "notes": "LLM quote was not verbatim (mixed two sentences); replaced with exact fragments"
+ },
+ "F02": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "quotes": [
+   "Космический аппарат с марсоходом планировали запустить в 2020 году, однако запуск был перенесён на 2022 год, а затем на 2028 год"
+  ],
+  "answer": "Первоначально планировали в 2020 году; последний перенос - на 2028 год (до этого переносили на 2022).",
+  "notes": "quote replaced with exact sentence"
+ },
+ "F03": {
+  "decision": "reject",
+  "reason": "source document is internally inconsistent: section of Космос-356 says Космос-321 was launched 10 Aug 1970, so the answer is ambiguous"
+ },
+ "F04": {
+  "decision": "accept",
+  "reason": "verified against document text"
+ },
+ "F05": {
+  "decision": "accept",
+  "reason": "verified against document text"
+ },
+ "F06": {
+  "decision": "accept",
+  "reason": "verified against document text"
+ },
+ "F07": {
+  "decision": "accept",
+  "reason": "verified against document text"
+ },
+ "F08": {
+  "decision": "reject",
+  "reason": "not self-contained: 'Когда стыковка?' names no object"
+ },
+ "F09": {
+  "decision": "accept",
+  "reason": "verified against document text"
+ },
+ "F10": {
+  "decision": "reject",
+  "reason": "not self-contained: 'Какая масса спутника?' names no object"
+ },
+ "F11": {
+  "decision": "accept",
+  "reason": "verified against document text"
+ },
+ "F12": {
+  "decision": "reject",
+  "reason": "not self-contained: no object named, quote is about Эхо-1 only"
+ },
+ "F13": {
+  "decision": "reject",
+  "reason": "wrong premise: both DS-1 launches failed (rocket accidents), the quoted date is a failed launch table row"
+ },
+ "F14": {
+  "decision": "accept",
+  "reason": "verified against document text"
+ },
+ "F15": {
+  "decision": "accept",
+  "reason": "verified against document text"
+ },
+ "F16": {
+  "decision": "accept",
+  "reason": "verified against document text"
+ },
+ "F17": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "notes": "quote is a wiki template {{date|07|08|1970|1}}; kept as realistic dirty evidence"
+ },
+ "F18": {
+  "decision": "accept",
+  "reason": "verified against document text"
+ },
+ "F19": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "quotes": [
+   "Запуск = 9 января 2014"
+  ],
+  "notes": "document is inconsistent (body says deployed from ISS 28 Feb 2014); reference follows the infobox"
+ },
+ "F20": {
+  "decision": "reject",
+  "reason": "ambiguous: Алмаз-Т, Алмаз-1А documents also give masses for 'Алмаз' stations"
+ },
+ "F21": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Какую максимальную скорость может развить корабль с термоядерным прямоточным двигателем Бассарда?",
+  "notes": "removed 'по данным из текста' from the question"
+ },
+ "F22": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Каков апоцентр орбиты спутника «Космос-1867»?",
+  "answer": "797 км",
+  "notes": "question rewritten: quote gives apocenter, not launch altitude"
+ },
+ "F23": {
+  "decision": "accept",
+  "reason": "verified against document text"
+ },
+ "F24": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Когда премьер-министр Индии заложил первый камень космодрома Куласекарапаттинам?",
+  "answer": "28 февраля 2024 года",
+  "quotes": [
+   "Первый камень в фундамент был заложен около 9:45 28 февраля."
+  ],
+  "notes": "question names the object; quote replaced with the sentence confirming it happened"
+ },
+ "F25": {
+  "decision": "accept",
+  "reason": "verified against document text"
+ },
+ "F26": {
+  "decision": "reject",
+  "reason": "duplicate coverage: document 'Blue Ghost (посадочный модуль)' also states the landing date"
+ },
+ "F27": {
+  "decision": "accept",
+  "reason": "verified against document text"
+ },
+ "F28": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "quotes": [
+   "18 ноября 2013 года автоматическая межпланетная станция запущена к Марсу."
+  ],
+  "notes": "LLM quote was unrelated (loss of contact); replaced after checking the document"
+ },
+ "F29": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "С какой скоростью должен лететь Interstellar Probe после гравитационного манёвра у Юпитера?",
+  "answer": "6-7 а.е. в год"
+ },
+ "C00": {
+  "decision": "reject",
+  "reason": "quote of document B is an infobox fragment that is not verbatim; question is vague"
+ },
+ "C01": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Какая мягкая посадка на Луну была раньше - первая советская (Луна-9) или первая американская (программа «Сервейер»), и на сколько дней?",
+  "answer": "Раньше советская: Луна-9 села 3 февраля 1966 года, Сервейер-1 - 2 июня 1966 года, разница 119 дней.",
+  "notes": "question rewritten into a comparison; arithmetic checked by hand (Feb 3 -> Jun 2 1966 = 119 days)"
+ },
+ "C02": {
+  "decision": "reject",
+  "reason": "wrong: Vostok launched Gagarin, not the first satellite; question is not compound"
+ },
+ "C03": {
+  "decision": "reject",
+  "reason": "nonsense: no real link between SLS and the Columbia accident in the fragments"
+ },
+ "C04": {
+  "decision": "reject",
+  "reason": "answer vague and not supported by both fragments"
+ },
+ "C05": {
+  "decision": "reject",
+  "reason": "not compound: definition of 'generation ship' from one document, NASA fragment irrelevant"
+ },
+ "C06": {
+  "decision": "reject",
+  "reason": "nonsense: compares docking duration with 'status', hallucinated development order"
+ },
+ "C07": {
+  "decision": "reject",
+  "reason": "quote of document B not verbatim, answer hallucinated (Райков 'worked on ...')"
+ },
+ "C08": {
+  "decision": "reject",
+  "reason": "not self-contained: 'какая общая масса спутников?', no objects named"
+ },
+ "C09": {
+  "decision": "reject",
+  "reason": "speculative answer, not an extractable fact"
+ },
+ "C10": {
+  "decision": "reject",
+  "reason": "not compound: answered by one document"
+ },
+ "C11": {
+  "decision": "reject",
+  "reason": "answer mixes unrelated launches, quote B not verbatim"
+ },
+ "C12": {
+  "decision": "reject",
+  "reason": "nonsense arithmetic (mass + orbit height), quotes not verbatim"
+ },
+ "C13": {
+  "decision": "reject",
+  "reason": "hallucinated: Athena II is not a crew launcher"
+ },
+ "C14": {
+  "decision": "reject",
+  "reason": "answer hallucinated (1764 days), quotes not verbatim"
+ },
+ "C15": {
+  "decision": "reject",
+  "reason": "answer partially hallucinated, quote B not verbatim"
+ },
+ "C16": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Кто был командиром экипажа первого пилотируемого полёта Starliner (Boe-CFT) и кто вошёл в экипаж корабля Crew Dragon в миссии SpaceX DM-2?",
+  "answer": "Boe-CFT: командир Барри Уилмор (в экипаже также Сунита Уильямс); SpaceX DM-2: Даглас Хёрли и Боб Бенкен.",
+  "quotes": [
+   "Командир экипажа = Барри Уилмор | Члены экипажа = Сунита Уильямс",
+   "Члены экипажа = Даглас Хёрли и Боб Бенкен"
+  ],
+  "tags": [
+   "conjunctive"
+  ],
+  "notes": "question rewritten; both infobox fragments checked in the documents"
+ },
+ "C17": {
+  "decision": "reject",
+  "reason": "answer vague, quote B not verbatim"
+ },
+ "C18": {
+  "decision": "reject",
+  "reason": "answer circular, quote B not verbatim"
+ },
+ "C19": {
+  "decision": "reject",
+  "reason": "hallucinated 'first manned flight' claim"
+ },
+ "C20": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Какой из астронавтов - обладателей Космической медали Почёта Конгресса пилотировал корабль Liberty Bell 7 в полёте «Меркурий-Редстоун-4»?",
+  "answer": "Вирджил Гриссом (награждён посмертно, 1 октября 1978 года).",
+  "notes": "question rewritten so that both documents are needed (award list + flight document)"
+ },
+ "C21": {
+  "decision": "reject",
+  "reason": "quotes not verbatim, answer contains garbage text"
+ },
+ "C22": {
+  "decision": "reject",
+  "reason": "quotes not verbatim (templates), answer speculative"
+ },
+ "C23": {
+  "decision": "reject",
+  "reason": "question embeds the data itself, quote B not verbatim"
+ },
+ "C24": {
+  "decision": "reject",
+  "reason": "hallucinated text ('Landsatnbhy4'), answer not supported"
+ },
+ "C25": {
+  "decision": "reject",
+  "reason": "answer speculative, not an extractable fact"
+ },
+ "C26": {
+  "decision": "reject",
+  "reason": "quote A not verbatim, mass claim not supported"
+ },
+ "C27": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "На сколько суток срок активного существования спутника Фотон-М4 больше длительности полёта Бион-М №2?",
+  "answer": "На 30 суток: Фотон-М4 - 60 суток, Бион-М №2 - 30 суток.",
+  "notes": "question rewritten into a comparison; both infobox values checked"
+ },
+ "C28": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Какова большая тяга двигателя С5.92 разгонного блока «Фрегат» и какова масса аппарата МКА-ПН1 (Зонд-ПП) из серии МКА-ФКИ?",
+  "answer": "Тяга 19,9 кН (большая) при массе аппарата 160 кг.",
+  "quotes": [
+   "Тяга = 19,9 кН (большая тяга) 13,9 кН (малая тяга)",
+   "Масса = 160 кг"
+  ],
+  "tags": [
+   "conjunctive"
+  ],
+  "notes": "two facts from two documents; lowest-quality compound type, kept as conjunctive"
+ },
+ "C29": {
+  "decision": "reject",
+  "reason": "answer is a generic comparison, quote B not verbatim"
+ },
+ "A00": {
+  "decision": "reject",
+  "reason": "answer invents roles not in the document; quote is a technical row"
+ },
+ "A01": {
+  "decision": "reject",
+  "reason": "'в тексте' phrasing, quote does not answer the question"
+ },
+ "A02": {
+  "decision": "reject",
+  "reason": "quote not verbatim, answer hallucinated about problems"
+ },
+ "A03": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Как отказ основного двигателя повлиял на срок службы спутника Intelsat 33e?",
+  "answer": "Вместе с другой аномалией отказ основного двигателя сократит срок службы аппарата на 3,5 года."
+ },
+ "A04": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "answer": "Из-за недостатка финансирования и отсутствия радиационно-стойкой электроники миссия «Лаплас» отодвинута на неопределённый срок.",
+  "quotes": [
+   "из-за недостатка финансирования и отсутствия радиационно-стойкой электроники, миссия «Лаплас» отодвинута на неопределенный срок"
+  ],
+  "notes": "quote replaced after checking the document"
+ },
+ "A05": {
+  "decision": "reject",
+  "reason": "definitional/factual question, not abstract"
+ },
+ "A06": {
+  "decision": "reject",
+  "reason": "answer invents roles not in the document"
+ },
+ "A07": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Какова была основная цель запуска аппарата «Рейнджер-1» и чем он закончился?",
+  "answer": "Основная цель - отработка вывода аппаратов программы «Рейнджер»; запуск неудачный, не удалось повторно включить двигатель второй ступени."
+ },
+ "A08": {
+  "decision": "reject",
+  "reason": "answer hallucinated, quote is a minor rename"
+ },
+ "A09": {
+  "decision": "reject",
+  "reason": "factual list question, quote not verbatim"
+ },
+ "A10": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Для чего создана Space Power Facility и чем она уникальна?",
+  "answer": "Space Power Facility - крупнейшая в мире термальная вакуумная камера, созданная НАСА в 1969 году.",
+  "notes": "question rewritten from 'Что такое SPF?'"
+ },
+ "A11": {
+  "decision": "reject",
+  "reason": "document gives the four initial tasks but not their later change; the 'how changed' half is unsupported"
+ },
+ "A12": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "В каких областях проводились научные исследования во время полёта «Союз ТМ-17» на станции «Мир»?",
+  "answer": "В областях медицины, биологии, астрофизики, материаловедения и техники."
+ },
+ "A13": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Какова цель образовательного проекта Space-π?",
+  "answer": "Повысить популярность космонавтики среди российских школьников: с помощью наноспутников они могут поставить свой эксперимент на орбите и примерить профессию космического инженера."
+ },
+ "A14": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Почему обсуждается затопление МКС по оценкам Роскосмоса?",
+  "answer": "По оценкам Роскосмоса, уже к 2025 году устаревание станции приведёт к тому, что расходы на её поддержку будут сопоставимы с ценой создания новой станции.",
+  "quotes": [
+   "По оценкам Роскосмоса, уже к 2025 году устаревание станции приведёт к тому, что расходы на её поддержку будут сопоставимы с ценой создания новой станции."
+  ],
+  "notes": "answer limited to what the document says; 'debris risk' part of the LLM answer was unsupported"
+ },
+ "A15": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "answer": "Sapphire - первый канадский военный спутник наблюдения за техногенными и природными объектами на средних и высоких орбитах (6000-40 000 км); данные используются для обновления каталога спутников США NORAD."
+ },
+ "A16": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "answer": "Подготовить и упростить пилотируемую посадку близ южного полюса Луны в 2030-е годы с постройкой там обитаемого форпоста (Международной научной лунной станции)."
+ },
+ "A17": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "answer": "Данные с посадочных аппаратов ретранслировались на Землю через пролётные аппараты, а с аэростатных зондов - напрямую на 60-70-метровые наземные антенны."
+ },
+ "A18": {
+  "decision": "reject",
+  "reason": "two-part speculative question, answer not supported by the quote"
+ },
+ "A19": {
+  "decision": "reject",
+  "reason": "definitional question, quote not verbatim"
+ },
+ "K00": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Какой из спутников, Интеркосмос-3 или Интеркосмос-17, имеет больший апоцентр и на сколько километров?",
+  "answer": "Интеркосмос-3: апоцентр 1320 км, Интеркосмос-17: 519 км; у Интеркосмос-3 больше на 801 км.",
+  "tags": [
+   "numeric"
+  ]
+ },
+ "K06": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "На сколько дней раньше был запущен Прогресс М-07М, чем Прогресс М-08М?",
+  "answer": "М-07М запущен 10 сентября 2010, М-08М - 27 октября 2010; разница 47 дней.",
+  "tags": [
+   "numeric"
+  ],
+  "notes": "LLM arithmetic was wrong (48 days); recomputed"
+ },
+ "K08": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Какой из аппаратов, Венера-9 или Венера-10, был запущен раньше и на сколько дней?",
+  "answer": "Венера-9 (8 июня 1975) раньше Венеры-10 (14 июня 1975) на 6 дней.",
+  "tags": [
+   "numeric"
+  ],
+  "notes": "question simplified, LLM added a meaningless date-sum"
+ },
+ "K14": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Какова суммарная длительность полётов кораблей «Союз ТМ-33» и «Союз ТМ-34»?",
+  "answer": "195 сут 18 ч 52 мин 18 с + 198 сут 17 ч 37 мин 45 с = 394 суток 12 часов 30 минут 3 секунды.",
+  "tags": [
+   "numeric"
+  ],
+  "notes": "LLM sum was wrong (63 seconds); recomputed"
+ },
+ "K19": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Какова суммарная масса спутников Sentinel-2 и Sentinel-3?",
+  "answer": "1140 кг + 1250 кг = 2390 кг.",
+  "tags": [
+   "numeric"
+  ]
+ },
+ "K25": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Сколько дней прошло между запуском спутника «Космос-122» и запуском «Электро-Л № 1»?",
+  "answer": "Космос-122 запущен 25 июня 1966, Электро-Л № 1 - 20 января 2011; разница 16 280 дней.",
+  "tags": [
+   "numeric"
+  ],
+  "notes": "LLM said 1480 days; recomputed with datetime"
+ },
+ "K26": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Насколько масса спутника «Яхсат 1Б» больше массы «Экспресс АМ5»?",
+  "answer": "Яхсат 1Б - 6000 кг, Экспресс АМ5 - 3400 кг; разница 2600 кг.",
+  "tags": [
+   "numeric"
+  ],
+  "notes": "question made self-contained (LLM version was 'какая масса больше?')"
+ },
+ "K29": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Какова суммарная масса марсохода «Оппортьюнити» и орбитального аппарата «Марс Одиссей»?",
+  "answer": "185 кг + 725 кг = 910 кг.",
+  "tags": [
+   "numeric"
+  ]
+ },
+ "K33": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "На сколько килограммов вертолёт Advanced Mars Helicopter тяжелее Ingenuity?",
+  "answer": "4,6 кг - 1,8 кг = 2,8 кг.",
+  "tags": [
+   "numeric"
+  ],
+  "notes": "question made self-contained"
+ },
+ "K38": {
+  "decision": "accept",
+  "reason": "verified against document text",
+  "question": "Какой из аппаратов тяжелее, Меркурий-Атлас-2 или Литл Джо-5A, и на сколько?",
+  "answer": "Меркурий-Атлас-2 тяжелее: 1154 кг против 1141 кг, на 13 кг.",
+  "tags": [
+   "numeric"
+  ],
+  "notes": "question made self-contained"
+ },
+ "K01": {
+  "decision": "reject",
+  "reason": "compares dry mass with launch mass (different parameters), LLM arithmetic wrong"
+ },
+ "K02": {
+  "decision": "reject",
+  "reason": "not self-contained: 'какая дата запуска была раньше?'"
+ },
+ "K03": {
+  "decision": "reject",
+  "reason": "quote B not verbatim; LLM says metres vs question says centimetres"
+ },
+ "K04": {
+  "decision": "reject",
+  "reason": "not self-contained: 'что большее?'"
+ },
+ "K05": {
+  "decision": "reject",
+  "reason": "mixes dry mass of Briz with satellite mass; two sub-questions"
+ },
+ "K07": {
+  "decision": "reject",
+  "reason": "not self-contained, answered by one document"
+ },
+ "K09": {
+  "decision": "reject",
+  "reason": "nonsense question (196 vs 196,0)"
+ },
+ "K10": {
+  "decision": "reject",
+  "reason": "degenerate: both masses equal 1,05 kg"
+ },
+ "K11": {
+  "decision": "reject",
+  "reason": "nonsense: sum of longitudes"
+ },
+ "K12": {
+  "decision": "reject",
+  "reason": "orbit apocenters of probes change across phases, answer ambiguous"
+ },
+ "K13": {
+  "decision": "reject",
+  "reason": "quotes not verbatim, hallucinated reasoning"
+ },
+ "K15": {
+  "decision": "reject",
+  "reason": "degenerate: documents give the same launch time"
+ },
+ "K16": {
+  "decision": "reject",
+  "reason": "nonsense: eccentricity of Mars compared with a probe"
+ },
+ "K17": {
+  "decision": "reject",
+  "reason": "LLM arithmetic wrong, awkward duration sum"
+ },
+ "K18": {
+  "decision": "reject",
+  "reason": "valid but near-identical to K14 (kept one duration-sum question for variety)"
+ },
+ "K20": {
+  "decision": "reject",
+  "reason": "valid but near-identical to K19/K29 (mass sum)"
+ },
+ "K21": {
+  "decision": "reject",
+  "reason": "not self-contained: 'какой диаметр больше?'"
+ },
+ "K22": {
+  "decision": "reject",
+  "reason": "mixed question: death dates, answer wrong"
+ },
+ "K23": {
+  "decision": "reject",
+  "reason": "valid but date-difference type already covered by K06/K08/K25 (over-representation)"
+ },
+ "K24": {
+  "decision": "reject",
+  "reason": "compares apocenter to a range (403-490 km), no unique answer"
+ },
+ "K27": {
+  "decision": "reject",
+  "reason": "counts of launches change over time, answer ambiguous"
+ },
+ "K28": {
+  "decision": "reject",
+  "reason": "quote B is pericenter, not apocenter"
+ },
+ "K30": {
+  "decision": "reject",
+  "reason": "time intervals in templates, answer unsupported"
+ },
+ "K31": {
+  "decision": "reject",
+  "reason": "approximate masses (~2000 kg)"
+ },
+ "K32": {
+  "decision": "reject",
+  "reason": "durations in months, LLM arithmetic garbage"
+ },
+ "K34": {
+  "decision": "reject",
+  "reason": "launch date of Tianzhou-8 in the infobox is a plan, not a fact"
+ },
+ "K35": {
+  "decision": "reject",
+  "reason": "not self-contained, planned vs actual date mixed"
+ },
+ "K36": {
+  "decision": "reject",
+  "reason": "'typical mass' ambiguous, not self-contained"
+ },
+ "K37": {
+  "decision": "reject",
+  "reason": "not self-contained, apogee sum meaningless"
+ },
+ "K39": {
+  "decision": "reject",
+  "reason": "valid but near-identical to K19/K29 (mass sum)"
+ },
+ "N00": {
+  "decision": "accept",
+  "reason": "grep + manual check: the corpus does not contain the answer",
+  "entity": "SCORE",
+  "entity_hits": 1,
+  "notes": "SCORE mentioned in Курьер-1А only as a predecessor (launched 1958); mass never given"
+ },
+ "N01": {
+  "decision": "accept",
+  "reason": "grep + manual check: the corpus does not contain the answer",
+  "entity": "Интеркосмос-10",
+  "entity_hits": 1,
+  "notes": "only a wikilink in a list of VLF experiments in Интеркосмос-3; no mass",
+  "question": "Какова масса спутника «Интеркосмос-10»?"
+ },
+ "N03": {
+  "decision": "accept",
+  "reason": "grep + manual check: the corpus does not contain the answer",
+  "entity": "Cos-B",
+  "entity_hits": 0,
+  "notes": "no mentions in the corpus"
+ },
+ "N11": {
+  "decision": "accept",
+  "reason": "grep + manual check: the corpus does not contain the answer",
+  "entity": "UNICubeSAT",
+  "entity_hits": 0,
+  "notes": "no mentions in the corpus"
+ },
+ "N12": {
+  "decision": "accept",
+  "reason": "grep + manual check: the corpus does not contain the answer",
+  "entity": "GHOSt",
+  "entity_hits": 0,
+  "notes": "no case-sensitive mentions (case-insensitive hits are 'Blue Ghost')"
+ },
+ "N13": {
+  "decision": "accept",
+  "reason": "grep + manual check: the corpus does not contain the answer",
+  "entity": "Euclid",
+  "entity_hits": 1,
+  "notes": "only a navigation link in the Solar Orbiter infobox; no launch date"
+ },
+ "N15": {
+  "decision": "accept",
+  "reason": "grep + manual check: the corpus does not contain the answer",
+  "entity": "УР-900",
+  "entity_hits": 0,
+  "notes": "no mentions in the corpus"
+ },
+ "N16": {
+  "decision": "accept",
+  "reason": "grep + manual check: the corpus does not contain the answer",
+  "entity": "SUSIE",
+  "entity_hits": 0,
+  "notes": "no mentions in the corpus"
+ },
+ "N17": {
+  "decision": "accept",
+  "reason": "grep + manual check: the corpus does not contain the answer",
+  "entity": "PAM-D",
+  "entity_hits": 2,
+  "notes": "PAM-D appears in Дельта-3000/Минотавр-4 only as a stage designation/photo caption; mass never given",
+  "question": "Какова масса разгонного модуля PAM-D?"
+ },
+ "N21": {
+  "decision": "accept",
+  "reason": "grep + manual check: the corpus does not contain the answer",
+  "entity": "Союз ТМА-12М",
+  "entity_hits": 1,
+  "notes": "only a navigation link in Союз ТМА-13М; no date"
+ },
+ "N02": {
+  "decision": "reject",
+  "reason": "not self-contained: 'Когда был запущен Спутник?' (523 docs mention the word)"
+ },
+ "N04": {
+  "decision": "reject",
+  "reason": "false premise: Mars Telecommunications Orbiter was never launched"
+ },
+ "N05": {
+  "decision": "reject",
+  "reason": "ambiguous entity (Енисей-А1 / Енисей-2 / ракета), some documents mention plans"
+ },
+ "N06": {
+  "decision": "reject",
+  "reason": "garbled question (crew of a satellite)"
+ },
+ "N07": {
+  "decision": "reject",
+  "reason": "answerable: Союз-30 crew is in 3 documents"
+ },
+ "N08": {
+  "decision": "reject",
+  "reason": "nonsense: 'Кем разработан Кретьен, Жан-Лу?' (a person)"
+ },
+ "N09": {
+  "decision": "reject",
+  "reason": "answerable: РД-253 developer is in the Энергомаш document"
+ },
+ "N10": {
+  "decision": "reject",
+  "reason": "nonsense: 'Кто разработал Scaled Composites?'"
+ },
+ "N14": {
+  "decision": "reject",
+  "reason": "launch date of Курьер-1Б is in Курьер-1А (answerable) and the question is garbled"
+ },
+ "N18": {
+  "decision": "reject",
+  "reason": "answerable: launch listed in 'Список космических запусков СССР в 1978 году'"
+ },
+ "N19": {
+  "decision": "reject",
+  "reason": "answerable: first launch date of Titan 34D is in the 'Список ракет-носителей'"
+ },
+ "N20": {
+  "decision": "reject",
+  "reason": "launch can be inferred from docking dates in the Мир document (not clean negative)"
+ },
+ "N22": {
+  "decision": "reject",
+  "reason": "answerable: Пионер-10 is mentioned in 7 documents"
+ },
+ "N23": {
+  "decision": "reject",
+  "reason": "СПД-100 is an engine, not a satellite (false premise)"
+ }
+}

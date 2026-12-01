@@ -19,8 +19,13 @@ def test_cache_hit_skips_network(tmp_path):
     key = prompt_hash("m", msgs, 0.0, 10, 42, False)
     cache.write_text(
         json.dumps(
-            {"key": key, "text": "ответ", "prompt_tokens": 3, "completion_tokens": 2,
-             "latency_s": 0.5}
+            {
+                "key": key,
+                "text": "ответ",
+                "prompt_tokens": 3,
+                "completion_tokens": 2,
+                "latency_s": 0.5,
+            }
         )
         + "\n"
     )
