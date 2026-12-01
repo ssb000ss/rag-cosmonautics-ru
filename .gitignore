@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.env
+# large artifacts: rebuild with scripts/download_corpus.py
+data/raw/*
+!data/raw/corpus.jsonl.gz
+!data/raw/titles.json
+data/processed/
+data/embeddings/
+# keep small caches/gold in git
+!data/gold/
+!data/cache/
+*.parquet
+*.npy
