@@ -101,8 +101,14 @@ def collect_titles(client: httpx.Client) -> list[str]:
             cache_file.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
         pages, subcats = cache[cat]
         titles.update(pages)
-        log.info("cat=%s depth=%d pages=%d subcats=%d total=%d", cat, depth, len(pages),
-                 len(subcats), len(titles))
+        log.info(
+            "cat=%s depth=%d pages=%d subcats=%d total=%d",
+            cat,
+            depth,
+            len(pages),
+            len(subcats),
+            len(titles),
+        )
         if depth < MAX_DEPTH:
             queue.extend((s, depth + 1) for s in subcats)
     return sorted(titles)

@@ -12,8 +12,8 @@ from datasketch import MinHash, MinHashLSH
 
 URL_RE = re.compile(r"https?://\S+|www\.\S+")
 EMOJI_RE = re.compile(
-    "[\U0001F300-\U0001FAFF\U00002600-\U000027BF\U0001F000-\U0001F2FF\U00002B00-\U00002BFF"
-    "\U0000FE0F\U0000200D]"
+    "[\U0001f300-\U0001faff\U00002600-\U000027bf\U0001f000-\U0001f2ff\U00002b00-\U00002bff"
+    "\U0000fe0f\U0000200d]"
 )
 NUMBER_RE = re.compile(r"^[\d\W]*\d[\d\W]*$")
 MARKUP_RE = re.compile(r"\{\{|\}\}|\[\[|\]\]|<[^>]+>|^={2,}|={2,}$|^\||\|$|^'{2,}|'{2,}$|^#|^\*|^:")

@@ -15,7 +15,7 @@ from collections.abc import Sequence
 from dataclasses import dataclass
 from pathlib import Path
 
-from openai import APIConnectionError, APITimeoutError, OpenAI, RateLimitError
+from openai import APIConnectionError, APITimeoutError, InternalServerError, OpenAI, RateLimitError
 
 from rag.paths import CACHE
 
@@ -26,6 +26,7 @@ DEFAULT_MODEL = "qwen2.5:7b-instruct"
 CACHE_PATH = CACHE / "llm_cache.jsonl"
 
 Message = dict[str, str]
+_RETRYABLE = (APIConnectionError, APITimeoutError, RateLimitError, InternalServerError)
 
 
 @dataclass(frozen=True)
@@ -109,16 +110,24 @@ class LLMClient:
         if hit is not None:
             self.usage["cache_hits"] += 1
             return LLMResponse(
-                hit["text"], hit["prompt_tokens"], hit["completion_tokens"],
-                hit["latency_s"], True, key,
+                hit["text"],
+                hit["prompt_tokens"],
+                hit["completion_tokens"],
+                hit["latency_s"],
+                True,
+                key,
             )
-        text, p_tok, c_tok, latency = self._call(
-            messages, temperature, max_tokens, seed, json_mode
-        )
+        text, p_tok, c_tok, latency = self._call(messages, temperature, max_tokens, seed, json_mode)
         rec = {
-            "key": key, "model": self.model, "temperature": temperature,
-            "max_tokens": max_tokens, "seed": seed, "messages": list(messages),
-            "text": text, "prompt_tokens": p_tok, "completion_tokens": c_tok,
+            "key": key,
+            "model": self.model,
+            "temperature": temperature,
+            "max_tokens": max_tokens,
+            "seed": seed,
+            "messages": list(messages),
+            "text": text,
+            "prompt_tokens": p_tok,
+            "completion_tokens": c_tok,
             "latency_s": latency,
         }
         self._store(rec)
@@ -149,7 +158,12 @@ class LLMClient:
             start = time.perf_counter()
             try:
                 resp = self._client.chat.completions.create(**kwargs)
-            except (APIConnectionError, APITimeoutError, RateLimitError) as exc:
+            except (
+                APIConnectionError,
+                APITimeoutError,
+                RateLimitError,
+                InternalServerError,
+            ) as exc:
                 wait = 2**attempt
                 log.warning("LLM call failed (%s), retry in %ss", type(exc).__name__, wait)
                 time.sleep(wait)

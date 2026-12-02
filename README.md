@@ -21,3 +21,13 @@ uv pip install --python .venv/bin/python -e ".[dev]"
 .venv/bin/pytest -q
 ```
 LLM: local Ollama (`ollama pull qwen2.5:7b-instruct`, endpoint `http://localhost:11434/v1`).
+
+## KT 1 (branch `kt1`)
+Corpus: 870 ru.wikipedia documents on space exploration (raw wikitext), 3.9M bge-m3 tokens.
+Gold: 50 questions (15 factual / 15 compound / 10 abstract / 10 negative), frozen split val 36 / test 14.
+Baseline without RAG on val: see `reports/kt1.md` and `notebooks/kt1.ipynb`.
+
+Reproduce: `python scripts/download_corpus.py`, `scripts/generate_gold_candidates.py`,
+`scripts/generate_gold_compound_v2.py`, manual review (`data/gold/review.json`), `scripts/build_gold.py`
+(do not re-run after experiments start: the split is frozen), `scripts/run_baseline_no_rag.py`.
+Notebook kernel: `python -m ipykernel install --sys-prefix --name rag_project`.

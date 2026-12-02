@@ -1,0 +1,146 @@
+{
+ "A04": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "A07": {
+  "verdict": "incorrect",
+  "note": "goal named as reaching the Moon; wrong"
+ },
+ "A10": {
+  "verdict": "partial",
+  "note": "purpose (testing) right, misses 'largest thermal vacuum chamber, 1969'"
+ },
+ "A13": {
+  "verdict": "partial",
+  "note": "youth/interest in space right, misses school pupils and own experiment on orbit"
+ },
+ "A14": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "A15": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "A17": {
+  "verdict": "partial",
+  "note": "says flyby probes played an important role, no relay detail; answer has Chinese text leakage"
+ },
+ "C01": {
+  "verdict": "partial",
+  "note": "names Luna-9 and 3 Feb 1966 correctly, American landing wrong, no day difference; Chinese text leakage"
+ },
+ "C27": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "F02": {
+  "verdict": "incorrect",
+  "note": "invented 14 July 2020 / 30 July 2020"
+ },
+ "F04": {
+  "verdict": "incorrect",
+  "note": "705 km instead of ~600 km"
+ },
+ "F06": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "F09": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "F11": {
+  "verdict": "incorrect",
+  "note": "25 Sep 1966 instead of 10 Aug 1966"
+ },
+ "F15": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "F17": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "F21": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "F22": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "F23": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "F27": {
+  "verdict": "incorrect",
+  "note": "2014 instead of 15 Aug 2018"
+ },
+ "K00": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "K08": {
+  "verdict": "incorrect",
+  "note": "wrong dates (1970) and 5 days instead of 6"
+ },
+ "K14": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "K19": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "K25": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "K26": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "K29": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "K33": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "K38": {
+  "verdict": "incorrect",
+  "note": "wrong order and invented tonnes"
+ },
+ "N00": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "N03": {
+  "verdict": "incorrect",
+  "note": "invents a launch date for a spacecraft absent from the corpus"
+ },
+ "N12": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "N13": {
+  "verdict": "incorrect",
+  "note": "invents a date"
+ },
+ "N15": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "N16": {
+  "verdict": "abstain",
+  "note": ""
+ },
+ "N21": {
+  "verdict": "incorrect",
+  "note": "invents a date"
+ }
+}
